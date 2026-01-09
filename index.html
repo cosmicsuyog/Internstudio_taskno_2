@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Play notes with your mouse , keyboard and touch-enabled paino that runs in your browser with zero dependencies."
+    />
+    <meta property="og:title" content="Piano" />
+    <meta
+      property="og:description"
+      content="Play notes with your mouse , keyboard and touch-enabled paino that runs in your browser with zero dependencies."
+    />
+    <meta property="og:image" content="piano.png" />
+    <meta property="og:type" content="website" />
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+    <title>Piano - Play notes</title>
+  </head>
+
+  <body>
+    <main class="wrapper">
+      <header>
+        <h1>Piano</h1>
+
+        <div class="controls">
+          <label class="volume-slider">
+            <span>Volume</span>
+            <input type="range" min="0" max="1" step="0.01" value="1" />
+          </label>
+          <label class="keys-checkbox">
+            <span>Show Keys</span>
+            <input type="checkbox" checked aria-pressed="true" />
+          </label>
+        </div>
+      </header>
+      <ul class="piano-keys" role="group" aria-label="Piano keyboard">
+        <li
+          class="key white"
+          data-key="a"
+          tabindex="0"
+          role="button"
+          aria-label="C note"
+        >
+          a
+        </li>
+        <li
+          class="key black"
+          data-key="w"
+          tabindex="0"
+          role="button"
+          aria-label="C-sharp note"
+        >
+          w
+        </li>
+        <li
+          class="key white"
+          data-key="s"
+          tabindex="0"
+          role="button"
+          aria-label="D note"
+        >
+          s
+        </li>
+        <li
+          class="key black"
+          data-key="e"
+          tabindex="0"
+          role="button"
+          aria-label="D-sharp note"
+        >
+          e
+        </li>
+        <li
+          class="key white"
+          data-key="d"
+          tabindex="0"
+          role="button"
+          aria-label="E note"
+        >
+          d
+        </li>
+        <li
+          class="key white"
+          data-key="f"
+          tabindex="0"
+          role="button"
+          aria-label="F note"
+        >
+          f
+        </li>
+        <li
+          class="key black"
+          data-key="t"
+          tabindex="0"
+          role="button"
+          aria-label="F-sharp note"
+        >
+          t
+        </li>
+        <li
+          class="key white"
+          data-key="g"
+          tabindex="0"
+          role="button"
+          aria-label="G note"
+        >
+          g
+        </li>
+        <li
+          class="key black"
+          data-key="y"
+          tabindex="0"
+          role="button"
+          aria-label="G-sharp note"
+        >
+          y
+        </li>
+        <li
+          class="key white"
+          data-key="h"
+          tabindex="0"
+          role="button"
+          aria-label="A note"
+        >
+          h
+        </li>
+        <li
+          class="key black"
+          data-key="u"
+          tabindex="0"
+          role="button"
+          aria-label="A-sharp note"
+        >
+          u
+        </li>
+        <li
+          class="key white"
+          data-key="j"
+          tabindex="0"
+          role="button"
+          aria-label="B note"
+        >
+          j
+        </li>
+        <li
+          class="key white"
+          data-key="k"
+          tabindex="0"
+          role="button"
+          aria-label="C5 note"
+        >
+          k
+        </li>
+        <li
+          class="key black"
+          data-key="o"
+          tabindex="0"
+          role="button"
+          aria-label="C-sharp 5 note"
+        >
+          o
+        </li>
+        <li
+          class="key white"
+          data-key="l"
+          tabindex="0"
+          role="button"
+          aria-label="D5 note"
+        >
+          l
+        </li>
+        <li
+          class="key black"
+          data-key="p"
+          tabindex="0"
+          role="button"
+          aria-label="D-sharp 5 note"
+        >
+          p
+        </li>
+        <li
+          class="key white"
+          data-key=";"
+          tabindex="0"
+          role="button"
+          aria-label="E5 note"
+        >
+          ;
+        </li>
+      </ul>
+    </main>
+  </body>
+</html>
